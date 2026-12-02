@@ -1,0 +1,51 @@
+{
+  "api": 1,
+  "id": "shirase.hatch",
+  "name": "Cross-Hatch (homemade)",
+  "category": "Stylize",
+  "version": "0.1.0",
+  "author": "Shirase",
+  "description": "Luminance-driven line screen: parallel ink lines whose width grows with darkness, plus an optional cross direction in the shadows. Monochrome print texture.",
+  "params": [
+    {
+      "id": "angle",
+      "name": "Angle",
+      "type": "slider",
+      "default": 45,
+      "min": 0,
+      "max": 180
+    },
+    {
+      "id": "pitch",
+      "name": "Pitch",
+      "type": "slider",
+      "default": 8,
+      "min": 2,
+      "max": 40
+    },
+    {
+      "id": "cross",
+      "name": "Cross",
+      "type": "slider",
+      "default": 1,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "contrast",
+      "name": "Contrast",
+      "type": "slider",
+      "default": 1.0,
+      "min": 0.2,
+      "max": 3
+    },
+    {
+      "id": "invert",
+      "name": "Invert",
+      "type": "slider",
+      "default": 0,
+      "min": 0,
+      "max": 1
+    }
+  ]
+}

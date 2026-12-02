@@ -1,0 +1,19 @@
+{
+  "api": 1,
+  "id": "shirase.rgbsplit",
+  "name": "RGB Split (homemade test)",
+  "category": "Stylize",
+  "version": "0.1.0",
+  "author": "Shirase",
+  "description": "Chromatic aberration: R is sampled from x-amount, B from x+amount (buffer pixels); G and A are unchanged.",
+  "params": [
+    {
+      "id": "amount",
+      "name": "Amount",
+      "type": "slider",
+      "default": 6,
+      "min": 0,
+      "max": 50
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "api": 1,
+  "id": "shirase.quadtree",
+  "name": "Quadtree Grid (homemade)",
+  "category": "Stylize",
+  "version": "0.1.0",
+  "author": "Shirase",
+  "description": "Adaptive quadtree subdivision: busy regions split into fine cells, flat regions stay whole, each cell filled with its average colour. Analysis-UI / mosaic structure that follows the image content.",
+  "params": [
+    {
+      "id": "sensitivity",
+      "name": "Sensitivity",
+      "type": "slider",
+      "default": 0.1,
+      "min": 0,
+      "max": 0.6
+    },
+    {
+      "id": "min_cell",
+      "name": "Min Cell",
+      "type": "slider",
+      "default": 8,
+      "min": 2,
+      "max": 64
+    },
+    {
+      "id": "border",
+      "name": "Border",
+      "type": "slider",
+      "default": 1,
+      "min": 0,
+      "max": 4
+    },
+    {
+      "id": "mode",
+      "name": "Mode",
+      "type": "slider",
+      "default": 0,
+      "min": 0,
+      "max": 1
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "api": 1,
+  "id": "shirase.deepglow",
+  "name": "Deep Glow (homemade)",
+  "category": "Stylize",
+  "version": "0.1.0",
+  "author": "Shirase",
+  "description": "Thresholded multi-radius glow: only pixels above the luminance threshold bloom, blurred through a 3-level pyramid with decaying weights for a long smooth falloff. Darks are left untouched.",
+  "params": [
+    {
+      "id": "threshold",
+      "name": "Threshold",
+      "type": "slider",
+      "default": 0.6,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "intensity",
+      "name": "Intensity",
+      "type": "slider",
+      "default": 1.0,
+      "min": 0,
+      "max": 3
+    },
+    {
+      "id": "radius",
+      "name": "Radius",
+      "type": "slider",
+      "default": 1.0,
+      "min": 0.25,
+      "max": 3
+    },
+    {
+      "id": "falloff",
+      "name": "Falloff",
+      "type": "slider",
+      "default": 0.5,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "tint",
+      "name": "White Core",
+      "type": "slider",
+      "default": 0,
+      "min": 0,
+      "max": 1
+    }
+  ]
+}

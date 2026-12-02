@@ -1,0 +1,59 @@
+{
+  "api": 1,
+  "id": "shirase.grunge",
+  "name": "Grunge (homemade)",
+  "category": "Stylize",
+  "version": "0.1.0",
+  "author": "Shirase",
+  "description": "Seeded photographic film damage in one pass: animated fine grain (24 fps steps), vertical emulsion scratches with spatial gate weave, static print dust specks, vignette and a subtle brightness flicker - all deterministic from one seed (dust/scratches do not dance between frames; only grain and flicker are time-indexed). Photographic damage, not video damage.",
+  "params": [
+    {
+      "id": "amount",
+      "name": "Amount",
+      "type": "slider",
+      "default": 1.0,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "id": "grain",
+      "name": "Grain",
+      "type": "slider",
+      "default": 0.5,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "scratches",
+      "name": "Scratches",
+      "type": "slider",
+      "default": 0.6,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "dust",
+      "name": "Dust",
+      "type": "slider",
+      "default": 0.5,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "vignette",
+      "name": "Vignette",
+      "type": "slider",
+      "default": 0.4,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "seed",
+      "name": "Seed",
+      "type": "slider",
+      "default": 7,
+      "min": 0,
+      "max": 100
+    }
+  ]
+}
